@@ -4,6 +4,7 @@
 ##### Parameters:
 `"visualization_type": "heatmap" or "crosstabs"` <br />
 `"area_of_interest": "businesses" or "workforce"`
+"view_type": "charts" or "tables" (for visualization_type = crosstabs)
 
 ##### Sample response - heatmap
 
@@ -62,5 +63,45 @@
 ##### Sample response - crosstabs
 
 ```
-
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": [
+    {
+      "type": "Impact",
+      "visualization_control": "Sector",
+      "viewType": "chart",
+      "distribution_viz_control": [
+        {
+          "total": "",
+          "perc_of_total": "",
+          "label": "Hospitality"
+        },
+        {
+          "total": "",
+          "perc_of_total": "",
+          "label": "Transportation"
+        }
+      ],
+      "distribution_type": [
+        {
+          "total_responses": "",
+          "survey_question": "",
+          "chart_details": [
+            {
+              "total": "",
+              "perc_of_total": "",
+              "label": ""
+            },
+            {
+              "total": "",
+              "perc_of_total": "",
+              "label": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
 ```
