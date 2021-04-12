@@ -229,3 +229,55 @@
   "csv_link": "_____.csv"
 }
 ```
+#### `GET /api/v1/stories/`
+
+##### Parameters:
+`limit: 20` <br />
+`page_number: 1`
+
+##### Sample response:
+```
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": [
+    {
+      "id": "",
+      "category": "economy",
+      "title": "",
+      "writer": "",
+      "published date": "",
+      "image": "",
+      "article" : "",
+    },
+    {
+      "id": "",
+      "category": "social",
+      "title": "",
+      "writer": "",
+      "published date": "",
+      "image": "",
+      "article" : "",
+    }
+  ]
+}
+```
+#### `GET /api/v1/stories/{id}`
+
+##### Sample response:
+```
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": {
+    "title": "",
+    "writer": "",
+    "published date": "",
+    "image": "",
+    "image_caption": "",
+    "article": ""
+  }
+}
+```
+
+
