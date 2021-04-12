@@ -166,7 +166,7 @@
 #### `GET /api/v1/viz/crosstabs`
 
 ##### Parameters:
-`"area_of_interest": "businesses" or "workforce"` 
+`"area_of_interest": "businesses" or "workforce"` <br />
 `"view_type": "charts" or "tables"`
 
 
@@ -212,5 +212,20 @@
       ]
     }
   ]
+}
+```
+#### `POST /api/v1/download/`
+
+##### Parameters:
+`"area_of_interest": "businesses" or "workforce"` <br />
+`"type": "Impact" or "Need" or "Outlook" or "Preparedness"`
+`"survey_question": ""` <br />
+
+##### Sample response:
+```
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "csv_link": "_____.csv"
 }
 ```
