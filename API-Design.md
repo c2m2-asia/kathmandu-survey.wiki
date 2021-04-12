@@ -214,6 +214,7 @@
   ]
 }
 ```
+## Download
 #### `POST /api/v1/download/`
 
 ##### Parameters:
@@ -229,6 +230,7 @@
   "csv_link": "_____.csv"
 }
 ```
+## Stories
 #### `GET /api/v1/stories/`
 
 ##### Parameters:
