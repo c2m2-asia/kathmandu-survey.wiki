@@ -3,7 +3,7 @@
 
 ##### Parameters:
 `"area_of_interest": "businesses" or "workforce"` <br />
-`"type": "Impact" or "Need" or "Outlook" or "Preparedness"`
+`"type": "Impact" or "Need" or "Outlook" or "Preparedness"` <br />
 `"survey_question": ""` <br />
 
 ##### Sample response:
