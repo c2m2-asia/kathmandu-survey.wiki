@@ -129,8 +129,8 @@
 
 ##### Parameters:
 `"area_of_interest": "businesses" or "workforce"` <br />
-`"view_type": "charts" or "tables"`
-
+`"view_type": "charts" or "tables"` <br />
+`"type": "impact" or "need" or "outlook" or "preparedness"`
 
 ##### Sample response
 ```
