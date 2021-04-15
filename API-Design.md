@@ -129,8 +129,8 @@
 
 ##### Parameters:
 `"area_of_interest": "businesses" or "workforce"` <br />
-`"view_type": "charts" or "tables"` <br />
-`"type": "impact" or "need" or "outlook" or "preparedness"`
+~~"view_type": "charts" or "tables"~~ <br />
+`"data_dist_type": "impact" or "need" or "outlook" or "preparedness"`
 
 ##### Sample response
 ```
@@ -139,10 +139,8 @@
   "code": 200,
   "data": [
     {
-      "type": "Impact",
       "visualization_control": "Sector",
-      "viewType": "chart",
-      "distribution_viz_control": [
+      "distribution_by_viz_control": [
         {
           "total": "",
           "perc_of_total": "",
@@ -154,7 +152,7 @@
           "label": "Transportation"
         }
       ],
-      "distribution_type": [
+      "distribution_by_type": [
         {
           "total_responses": "",
           "survey_question": "",
