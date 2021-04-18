@@ -67,10 +67,7 @@
 ```
 
 ## Visualization
-#### `GET /api/v1/viz/heatmap`
-
-##### Parameters:
-`"area_of_interest": "businesses" or "workforce"` 
+#### `GET /api/v1/viz/heatmap/businesses` 
 
 ##### Sample response
 
@@ -80,7 +77,7 @@
   "code": 200,
   "data": [
     {
-      "type": "Impact/Need/Outlook",
+      "category": "Impact/Need/Outlook",
       "highlights": {
         "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
         "employment_category": "78% businesses’ employment was affected."
@@ -125,12 +122,45 @@
   ]
 }
 ```
-#### `GET /api/v1/viz/crosstabs`
+
+#### `GET /api/v1/viz/heatmap/workforce` 
+
+##### Sample response
+
+```
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": [
+    {
+      "category": "Impact/Need/Outlook",
+      "highlights": {
+        "migration_category": "10% नेपाली पर्यटन श्रमिकले कोभिड-१९ को कारणले आफु बस्दै आएको ठाउँ परिवर्तन गर्नुपर्यो",
+        "employment_category": " "
+      },
+      "distribution": {
+        "migration_category": [
+          {
+            "label": " ",
+            "total": "",
+            "perc_of_total": ""
+          },
+          {
+            "label": " ",
+            "total": "",
+            "perc_of_total": ""
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+#### `GET /api/v1/viz/crosstabs/businesses`
 
 ##### Parameters:
-`"area_of_interest": "businesses" or "workforce"` <br />
-~~"view_type": "charts" or "tables"~~ <br />
-`"data_dist_type": "impact" or "need" or "outlook" or "preparedness"`
+`"category": "impact" or "need" or "outlook" or "preparedness"`
 
 ##### Sample response
 ```
@@ -152,20 +182,21 @@
           "label": "Transportation"
         }
       ],
-      "distribution_by_type": [
+      "distribution_by_category": [
         {
-          "total_responses": "",
           "survey_question": "",
-          "chart_details": [
+          "details": [
             {
+              "labelx": "",
+              "labely": "",
               "total": "",
-              "perc_of_total": "",
-              "label": ""
+              "perc_of_total": ""
             },
             {
+              "labelx": "",
+              "labely": "",
               "total": "",
-              "perc_of_total": "",
-              "label": ""
+              "perc_of_total": ""
             }
           ]
         }
