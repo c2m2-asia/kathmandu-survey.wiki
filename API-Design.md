@@ -77,7 +77,7 @@
   "code": 200,
   "data": [
     {
-      "category": "Impact/Need/Outlook",
+      "research_area": "Impact/Need/Outlook",
       "highlights": {
         "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
         "employment_category": "78% businesses’ employment was affected."
@@ -133,7 +133,7 @@
   "code": 200,
   "data": [
     {
-      "category": "Impact/Need/Outlook",
+      "research_area": "Impact/Need/Outlook",
       "highlights": {
         "migration_category": "10% नेपाली पर्यटन श्रमिकले कोभिड-१९ को कारणले आफु बस्दै आएको ठाउँ परिवर्तन गर्नुपर्यो",
         "employment_category": " "
@@ -160,7 +160,7 @@
 #### `GET /api/v1/viz/crosstabs/businesses`
 
 ##### Parameters:
-`"category": "impact" or "need" or "outlook" or "preparedness"`
+`"research_area": "impact" or "need" or "outlook" or "preparedness"`
 
 ##### Sample response
 ```
@@ -182,7 +182,7 @@
           "label": "Transportation"
         }
       ],
-      "distribution_by_category": [
+      "distribution_by_research_area": [
         {
           "survey_question": "",
           "details": [
