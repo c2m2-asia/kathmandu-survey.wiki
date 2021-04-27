@@ -32,7 +32,7 @@
       "category": "economy",
       "title": "",
       "writer": "",
-      "published date": "",
+      "created_at": "",
       "image": "",
       "article" : "",
     },
@@ -41,7 +41,7 @@
       "category": "social",
       "title": "",
       "writer": "",
-      "published date": "",
+      "created_at": "",
       "image": "",
       "article" : "",
     }
@@ -58,7 +58,7 @@
   "data": {
     "title": "",
     "writer": "",
-    "published date": "",
+    "created_at": "",
     "image": "",
     "image_caption": "",
     "article": ""
@@ -157,7 +157,44 @@
 }
 ```
 
-#### `GET /api/v1/viz/crosstabs/businesses`
+#### `GET /api/v1/viz/crosstabs/workers/univariate/`
+
+##### Sample response
+```
+{
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": [
+    {
+      "research_area": "impact",
+      "distribution": {
+        "gender_category": [
+          {
+            "label_ne": "",
+            "label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          },
+          {
+            "label_ne": "",
+            "label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          },
+          {
+            "label_ne": "",
+            "label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+#### `GET /api/v1/viz/crosstabs/workers/bivariate/`
 
 ##### Parameters:
 `"research_area": "impact" or "need" or "outlook" or "preparedness"`
@@ -182,25 +219,34 @@
           "label": "Transportation"
         }
       ],
-      "distribution_by_research_area": [
-        {
-          "survey_question": "",
-          "details": [
-            {
-              "labelx": "",
-              "labely": "",
-              "total": "",
-              "perc_of_total": ""
-            },
-            {
-              "labelx": "",
-              "labely": "",
-              "total": "",
-              "perc_of_total": ""
-            }
-          ]
-        }
-      ]
+      "distribution_by_research_area": {
+        "x_variable_y_variable": [
+          {
+            "x_label_ne": "",
+            "x_label_en": "",
+            "y_label_ne": "",
+            "y_label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          },
+          {
+            "x_label_ne": "",
+            "x_label_en": "",
+            "y_label_ne": "",
+            "y_label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          },
+          {
+            "x_label_ne": "",
+            "x_label_en": "",
+            "y_label_ne": "",
+            "y_label_en": "",
+            "total": "",
+            "perc_of_total": ""
+          }
+        ]
+      }
     }
   ]
 }
