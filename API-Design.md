@@ -175,29 +175,41 @@ This was previously `/viz/workers/univariate`.
   "code": 200,
   "data": [
     {
-      "research_area": "impact",
-      "distribution": {
-        "gender_category": [
-          {
+      variable: "b_has_loan",
+      varable_label_en: "Do you have any outstanding loans", // maybe not needed if metadata available
+      variable_label_ne: "",
+      dist: [
+         {
             "label_ne": "",
-            "label_en": "",
+            "label_en": "Yes",
             "total": "",
             "perc_of_total": ""
-          },
-          {
+        },
+                 {
             "label_ne": "",
-            "label_en": "",
+            "label_en": "No",
             "total": "",
             "perc_of_total": ""
-          },
-          {
+        }
+      ]
+    }, {
+      variable: "i_lost_job",
+      varable_label_en: "Did you lose your job during the pandemic?",
+      variable_label_ne: "",
+      dist: [
+         {
             "label_ne": "",
-            "label_en": "",
+            "label_en": "Yes",
             "total": "",
             "perc_of_total": ""
-          }
-        ]
-      }
+        },
+                 {
+            "label_ne": "",
+            "label_en": "No",
+            "total": "",
+            "perc_of_total": ""
+        },
+      ]
     }
   ]
 }
