@@ -157,7 +157,7 @@
 }
 ```
 
-#### `GET /api/v1/data/distributions?survey=workers&var_group=impact&dimension=gender`
+#### `GET /api/v1/viz/distributions?survey=workers&var_group=impact&dimension=gender`
 
 ##### Parameters and values:
 1. `survey` can take the following values: `workers`, `businesses`
@@ -173,45 +173,46 @@ This was previously `/viz/workers/univariate`.
 {
   "message": "Successfully fetched",
   "code": 200,
-  "data": [
-    {
-      variable: "b_has_loan",
-      title_en: "Do you have any outstanding loans", // maybe not needed if metadata available
-      title_ne: "", // maybe not needed if metadata available
-      dist: [
-         {
-            "label_ne": "",
-            "label_en": "Yes",
-            "total": "",
-            "perc_of_total": ""
-        },
-                 {
-            "label_ne": "",
-            "label_en": "No",
-            "total": "",
-            "perc_of_total": ""
-        }
-      ]
-    }, {
-      variable: "i_lost_job",
-      title_en: "Did you lose your job during the pandemic?", // maybe not needed if metadata available
-      title_ne: "", // maybe not needed if metadata available
-      dist: [
-         {
-            "label_ne": "",
-            "label_en": "Yes",
-            "total": "",
-            "perc_of_total": ""
-        },
-                 {
-            "label_ne": "",
-            "label_en": "No",
-            "total": "",
-            "perc_of_total": ""
-        },
-      ]
-    }
-  ]
+  "data":[
+  {
+    variable: "b_has_loan",
+    title_en: "Do you have any outstanding loans", // maybe not needed if metadata available
+    title_ne: "", // maybe not needed if metadata available
+    dist: [
+      {
+        label_ne: "",
+        label_en: "Yes",
+        total: "",
+        perc_of_total: "",
+      },
+      {
+        label_ne: "",
+        label_en: "No",
+        total: "",
+        perc_of_total: "",
+      },
+    ],
+  },
+  {
+    variable: "i_lost_job",
+    title_en: "Did you lose your job during the pandemic?", // maybe not needed if metadata available
+    title_ne: "", // maybe not needed if metadata available
+    dist: [
+      {
+        label_ne: "",
+        label_en: "Yes",
+        total: "",
+        perc_of_total: "",
+      },
+      {
+        label_ne: "",
+        label_en: "No",
+        total: "",
+        perc_of_total: "",
+      },
+    ],
+  },
+];
 }
 ```
 
