@@ -157,7 +157,16 @@
 }
 ```
 
-#### `GET /api/v1/viz/workers/univariate/`
+#### `GET /api/v1/data/distributions?survey=workers&var_group=impact&dimension=gender`
+
+##### Parameters and values:
+1. `survey` can take the following values: `workers`, `businesses`
+2. `var_group` can take the following values: `impact`, `preparednes`, <add more here>
+3. `dimension` can take the following values: `gender`, `edu_levl`, <add more here>
+
+
+##### Notes
+This was previously `/viz/workers/univariate`.
 
 ##### Sample response
 ```
