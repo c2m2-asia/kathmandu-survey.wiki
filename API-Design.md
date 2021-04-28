@@ -216,7 +216,7 @@ This was previously `/viz/workers/univariate`.
 }
 ```
 
-#### `GET /api/v1/data/relationships?survey=workers&var_group=impact&dimension=gender`
+#### `GET /api/v1/viz/relationships?survey=workers&var_group=impact&dimension=gender`
 
 ##### Parameters and values:
 1. `survey` can take the following values: `workers`, `businesses`
