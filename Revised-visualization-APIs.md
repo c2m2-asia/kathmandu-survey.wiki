@@ -78,8 +78,8 @@ This was previously `/viz/workers/bivariate`.
     univariate: [
       {
         variable: "m_gender",
-        varable_label_en: "Do you have any outstanding loans", // maybe not needed if metadata available
-        variable_label_ne: "",
+        title_en: "Do you have any outstanding loans", // maybe not needed if metadata available
+        title_ne: "",
         dist: [
           {
             label_ne: "",
