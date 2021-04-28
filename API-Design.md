@@ -157,7 +157,7 @@
 }
 ```
 
-#### `GET /api/v1/viz/crosstabs/workers/univariate/`
+#### `GET /api/v1/viz/workers/univariate/`
 
 ##### Sample response
 ```
@@ -194,7 +194,7 @@
 }
 ```
 
-#### `GET /api/v1/viz/crosstabs/workers/bivariate/`
+#### `GET /api/v1/viz/workers/bivariate/`
 
 ##### Parameters:
 `"research_area": "impact" or "need" or "outlook" or "preparedness"`
