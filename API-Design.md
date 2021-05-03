@@ -157,13 +157,11 @@
 }
 ```
 
-#### `GET /api/v1/viz/distributions?survey=workers&var_group=impact&dimension=gender`
+#### `GET /api/v1/viz/distributions?survey=workers&var_group=impact`
 
 ##### Parameters and values:
 1. `survey` can take the following values: `workers`, `businesses`
-2. `var_group` can take the following values: `impact`, `preparednes`, <add more here>
-3. `dimension` can take the following values: `gender`, `edu_levl`, <add more here>
-
+2. `var_group` can take the following values: `impact`, `preparednes`, `outlook`, `need`
 
 ##### Notes
 This was previously `/viz/workers/univariate`.
@@ -233,7 +231,7 @@ This was previously `/viz/workers/bivariate`.
   message: "Successfully fetched",
   code: 200,
   data: {
-    univariate: [
+    dist_by_dimensions: [
       {
         variable: "m_gender",
         varable_label_en: "Do you have any outstanding loans", // maybe not needed if metadata available
@@ -260,7 +258,7 @@ This was previously `/viz/workers/bivariate`.
         ],
       },
     ],
-    bivariate: [
+    dist_by_var_group: [
       {
         X_variable: "m_gender",
         y_variable: "i_took_loan",
