@@ -260,55 +260,65 @@ This was previously `/viz/workers/bivariate`.
     ],
     "bivariate": [
       {
-        X_variable: "m_gender",
-        y_variable: "i_took_loan",
-        title_en: "",
-        title_ne: "",
-        chart_data: [
+        "title_en": "",
+        "title_ne": "",
+        "chart_data": [
           {
-            x_label_ne: "",
-            x_label_en: "Male",
-            y_label_ne: "",
-            y_label_en: "Yes, took loan",
-            total: "",
-            perc_of_total: "",
+            "y_label_en": "",
+            "y_label_ne": "",
+            "total": "",
+            "perc_of_total": "",
+            "dist": [
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              },
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              },
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              }
+            ]
           },
           {
-            x_label_ne: "",
-            x_label_en: "Female",
-            y_label_ne: "",
-            y_label_en: "Yes, took loan",
-            total: "",
-            perc_of_total: "",
-          },
-        ],
-      },
-      {
-        X_variable: "m_gender",
-        y_variable: "i_sold_assets",
-        title_en: "",
-        title_ne: "",
-        chart_data: [
-          {
-            x_label_ne: "",
-            x_label_en: "Male",
-            y_label_ne: "",
-            y_label_en: "Yes, sold assets",
-            total: "",
-            perc_of_total: "",
-          },
-          {
-            x_label_ne: "",
-            x_label_en: "Female",
-            y_label_ne: "",
-            y_label_en: "Yes, sold assets",
-            total: "",
-            perc_of_total: "",
-          },
-        ],
-      },
-    ],
-  },
-};
+            "y_label_en": "",
+            "y_label_ne": "",
+            "total": "",
+            "perc_of_total": "",
+            "dist": [
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              },
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              },
+              {
+                "x_label_en": "",
+                "x_label_ne": "",
+                "total": "",
+                "perc_of_total": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
 
 ```
