@@ -228,10 +228,10 @@ This was previously `/viz/workers/bivariate`.
 ##### Sample response
 ```
 {
-  message: "Successfully fetched",
-  code: 200,
-  data: {
-    dist_by_dimensions: [
+  "message": "Successfully fetched",
+  "code": 200,
+  "data": {
+    "univariate": [
       {
         variable: "m_gender",
         varable_label_en: "Do you have any outstanding loans", // maybe not needed if metadata available
@@ -258,7 +258,7 @@ This was previously `/viz/workers/bivariate`.
         ],
       },
     ],
-    dist_by_var_group: [
+    "bivariate": [
       {
         X_variable: "m_gender",
         y_variable: "i_took_loan",
