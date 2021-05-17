@@ -69,6 +69,8 @@
 ## Visualization
 #### `GET /api/v1/viz/heatmap/businesses` 
 
+##### Parameters and values:
+1. `var_group` can take the following values: `impact`, `preparednes`, <add more here>
 ##### Sample response
 
 ```
@@ -77,7 +79,6 @@
   "code": 200,
   "data": [
     {
-      "research_area": "Impact/Need/Outlook",
       "highlights": {
         "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
         "employment_category": "78% businesses’ employment was affected."
@@ -165,53 +166,6 @@
 }
 ```
 
-#### `GET /api/v1/viz/heatmap/workforce` 
-
-##### Sample response
-
-```
-{
-  "message": "Successfully fetched",
-  "code": 200,
-  "data": [
-    {
-      "research_area": "Impact/Need/Outlook",
-      "highlights": {
-        "migration_category": "10% नेपाली पर्यटन श्रमिकले कोभिड-१९ को कारणले आफु बस्दै आएको ठाउँ परिवर्तन गर्नुपर्यो",
-        "employment_category": " "
-      },
-      "distribution": {
-        "migration_category": [
-          {
-            "label": " ",
-            "total": "",
-            "perc_of_total": "",
-            "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
-          },
-          {
-            "label": " ",
-            "total": "",
-            "perc_of_total": "",
-            "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
-          }
-        ]
-      }
-    }
-  ]
-}
-```
 
 #### `GET /api/v1/viz/distributions?survey=workers&var_group=impact`
 
