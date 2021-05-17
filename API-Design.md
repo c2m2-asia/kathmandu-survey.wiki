@@ -87,34 +87,76 @@
           {
             "label": "None or insignificant impact",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           },
           {
             "label": "Revenue for 2020 was below 25% of 2019",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           },
           {
             "label": "Revenue for 2020 was between 25% to 50% of 2019",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           },
           {
             "label": "Revenue for 2020 was between 50% to 75% of 2019",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           }
         ],
         "employment_category": [
           {
             "label": "",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           },
           {
             "label": "",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           }
         ]
       }
@@ -143,12 +185,26 @@
           {
             "label": " ",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           },
           {
             "label": " ",
             "total": "",
-            "perc_of_total": ""
+            "perc_of_total": "",
+            "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        106.9183287,
+                        47.9007014
+                    ]
+                }
           }
         ]
       }
