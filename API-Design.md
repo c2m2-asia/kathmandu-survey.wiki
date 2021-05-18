@@ -79,10 +79,24 @@
   "code": 200,
   "data": [
     {
-      "highlights": {
+      "highlights": [
+        "impact": {
         "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
         "employment_category": "78% businesses’ employment was affected."
-      },
+       },
+       "outlook": {
+        "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
+        "employment_category": "78% businesses’ employment was affected."
+       },
+       "preparedness": {
+        "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
+        "employment_category": "78% businesses’ employment was affected."
+       },
+       "need": {
+        "revenue_category": "10% of businesses had revenue for 2020 below 25% of 2019",
+        "employment_category": "78% businesses’ employment was affected."
+       }
+      ],
       "distribution": {
         "revenue_category": [
           {
@@ -90,48 +104,72 @@
             "total": "",
             "perc_of_total": "",
             "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }
           },
           {
             "label": "Revenue for 2020 was below 25% of 2019",
             "total": "",
             "perc_of_total": "",
             "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }
           },
           {
             "label": "Revenue for 2020 was between 25% to 50% of 2019",
             "total": "",
             "perc_of_total": "",
             "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }
           },
           {
             "label": "Revenue for 2020 was between 50% to 75% of 2019",
             "total": "",
             "perc_of_total": "",
-            "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+            "geometry": "geometry": {
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }
           }
         ],
         "employment_category": [
@@ -140,24 +178,36 @@
             "total": "",
             "perc_of_total": "",
             "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }          
           },
           {
             "label": "",
             "total": "",
             "perc_of_total": "",
-            "geometry": {
-                    "type": "Point",
-                    "coordinates": [
-                        106.9183287,
-                        47.9007014
-                    ]
-                }
+           "geometry": {
+               "type": "MultiPoint",
+               "coordinates": [
+                  [
+                    4.446657,
+                    51.02457
+                  ],
+                  [
+                    4.479846,
+                    50.944796
+                  ]
+             ]
+           }
           }
         ]
       }
