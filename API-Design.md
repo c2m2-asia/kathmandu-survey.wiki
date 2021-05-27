@@ -231,46 +231,62 @@ This was previously `/viz/workers/univariate`.
 {
   "message": "Successfully fetched",
   "code": 200,
-  "data":[
-  {
-    variable: "b_has_loan",
-    title_en: "Do you have any outstanding loans", // maybe not needed if metadata available
-    title_ne: "", // maybe not needed if metadata available
-    dist: [
-      {
-        label_ne: "",
-        label_en: "Yes",
-        total: "",
-        perc_of_total: "",
+  "data": [
+    {
+      "variable": "b_has_loan",
+      "title": {
+        "en": "Do you have any outstanding loans?",
+        "ne": ""
       },
-      {
-        label_ne: "",
-        label_en: "No",
-        total: "",
-        perc_of_total: "",
+      "asked_condition": "general",
+      "asked_total": "110",
+      "dist": [
+        {
+          "label": {
+            "en": "No",
+            "ne": ""
+          },
+          "total": "",
+          "perc_of_total": ""
+        },
+        {
+          "label": {
+            "en": "No",
+            "ne": ""
+          },
+          "total": "",
+          "perc_of_total": ""
+        }
+      ]
+    },
+    {
+      "variable": "i_lost_job",
+      "title": {
+        "en": "Did you lose your job during the pandemic?",
+        "ne": ""
       },
-    ],
-  },
-  {
-    variable: "i_lost_job",
-    title_en: "Did you lose your job during the pandemic?", // maybe not needed if metadata available
-    title_ne: "", // maybe not needed if metadata available
-    dist: [
-      {
-        label_ne: "",
-        label_en: "Yes",
-        total: "",
-        perc_of_total: "",
-      },
-      {
-        label_ne: "",
-        label_en: "No",
-        total: "",
-        perc_of_total: "",
-      },
-    ],
-  },
-];
+      "asked_condition": "general",
+      "asked_total": "110",
+      "dist": [
+        {
+          "label": {
+            "en": "Yes",
+            "ne": ""
+          },
+          "total": "",
+          "perc_of_total": ""
+        },
+        {
+          "label": {
+            "en": "No",
+            "ne": ""
+          },
+          "total": "",
+          "perc_of_total": ""
+        }
+      ]
+    }
+  ]
 }
 ```
 
