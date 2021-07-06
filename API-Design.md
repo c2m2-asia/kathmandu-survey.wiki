@@ -78,81 +78,61 @@
   "message": "Successfully fetched",
   "code": 200,
   "data": {
-    "parent": {
-      "impact": {
-        "revenue_category": {
-          "highlights": {
-            "en": "Revenues for most of the businesses is almost zero",
-            "ne": "धेरै जसो ब्यापारका लागि राजस्व शून्य छ"
-          }
-        },
-        "employment_category": {
-          "highlights": {
-            "en": "Around 95% businesses shut down, among them 17% will never open again",
-            "ne": "लगभग 95% व्यवसायहरू बन्द भए, ती मध्ये 17% फेरि कहिले पनि खुल्दैन"
-          }
+    "highlights": [
+      {
+        "variablename": "revenue_category",
+        "variablegroup": "impact",
+        "label": {
+          "en": "Revenues for most of the businesses is almost zero",
+          "ne": "धेरै जसो ब्यापारका लागि राजस्व शून्य छ"
         }
       },
-      "outlook": {
-        "revenue_category": {
-          "highlights": {
-            "en": "Revenues for most of the businesses is almost zero",
-            "ne": "धेरै जसो ब्यापारका लागि राजस्व शून्य छ"
-          }
-        },
-        "employment_category": {
-          "highlights": {
-            "en": "Around 95% businesses shut down, among them 17% will never open again",
-            "ne": "लगभग 95% व्यवसायहरू बन्द भए, ती मध्ये 17% फेरि कहिले पनि खुल्दैन"
-          }
-        }
-      },
-      "preparedness": {
-        "revenue_category": {
-          "highlights": {
-            "en": "Revenues for most of the businesses is almost zero",
-            "ne": "धेरै जसो ब्यापारका लागि राजस्व शून्य छ"
-          }
-        },
-        "employment_category": {
-          "highlights": {
-            "en": "Around 95% businesses shut down, among them 17% will never open again",
-            "ne": "लगभग 95% व्यवसायहरू बन्द भए, ती मध्ये 17% फेरि कहिले पनि खुल्दैन"
-          }
-        }
-      },
-      "need": {
-        "revenue_category": {
-          "highlights": {
-            "en": "Revenues for most of the businesses is almost zero",
-            "ne": "धेरै जसो ब्यापारका लागि राजस्व शून्य छ"
-          }
-        },
-        "employment_category": {
-          "highlights": {
-            "en": "Around 95% businesses shut down, among them 17% will never open again",
-            "ne": "लगभग 95% व्यवसायहरू बन्द भए, ती मध्ये 17% फेरि कहिले पनि खुल्दैन"
-          }
+      {
+        "variablename": "employment_category",
+        "variablegroup": "outlook",
+        "label": {
+          "en": "Around 95% businesses shut down, among them 17% will never open again",
+          "ne": "लगभग 95% व्यवसायहरू बन्द भए, ती मध्ये 17% फेरि कहिले पनि खून्य छ"
         }
       }
-    },
-    "child": {
+    ],
+    "distribution": {
       "revenue_category": [
         {
-          "label": "None or insignificant impact",
+          "label": {
+            "en": "None or insignificant impact",
+            "ne": ""
+          },
           "total": "",
           "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
+          "geometries": {
+            "features": [
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              },
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              }
             ]
           }
         },
@@ -160,53 +140,34 @@
           "label": "Revenue for 2020 was below 25% of 2019",
           "total": "",
           "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
-            ]
-          }
-        },
-        {
-          "label": "Revenue for 2020 was between 25% to 50% of 2019",
-          "total": "",
-          "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
-            ]
-          }
-        },
-        {
-          "label": "Revenue for 2020 was between 50% to 75% of 2019",
-          "total": "",
-          "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
+          "geometries": {
+            "features": [
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              },
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              }
             ]
           }
         }
@@ -216,17 +177,34 @@
           "label": "",
           "total": "",
           "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
+          "geometries": {
+            "features": [
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              },
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              }
             ]
           }
         },
@@ -234,41 +212,36 @@
           "label": "",
           "total": "",
           "perc_of_total": "",
-          "geometry": {
-            "type": "MultiPoint",
-            "coordinates": [
-              [
-                4.446657,
-                51.02457
-              ],
-              [
-                4.479846,
-                50.944796
-              ]
+          "geometries": {
+            "features": [
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              },
+              {
+                "businessname": "Himalayan restaurant",
+                "businesstype": "Restaurant and Bar",
+                "geometry": {
+                  "type": "Point",
+                  "coordinates": [
+                    [
+                      4.446657,
+                      51.02457
+                    ]
+                  ]
+                }
+              }
             ]
           }
-        }
-      ]
-    },
-    "poi_detail": {
-      "restaurant": [
-        {
-          "businessname": "Himalayan restaurant",
-          "coordinates": []
-        },
-        {
-          "businessname": "Himalayan restaurant",
-          "coordinates": []
-        }
-      ],
-      "travel and tours": [
-        {
-          "businessname": "Himalayan travel and tours",
-          "coordinates": []
-        },
-        {
-          "businessname": "Himalayan travel and tours",
-          "coordinates": []
         }
       ]
     }
